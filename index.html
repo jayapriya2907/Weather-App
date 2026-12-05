@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ATMOS Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h2>☁ ATMOS</h2>
+        <p>LIVE WEATHER APPLICATION</p>
+    </header>
+
+    <div class="intro">
+        <h1>Discover Your <span>Weather.</span></h1>
+        <p>Get real-time weather updates for any city.</p>
+    </div>
+
+    <div class="search-box">
+        <input type="text" id="cityInput"
+               placeholder="Enter city name...">
+        <button onclick="getWeather()">Search</button>
+    </div>
+
+    <p id="error"></p>
+
+    <div class="weather-card">
+
+        <h2 id="city">Search Your City</h2>
+        <p id="country">Your weather starts here</p>
+
+        <img id="icon"
+             src="https://openweathermap.org/img/wn/01d@2x.png"
+             alt="Weather icon">
+
+        <h1 id="temperature">--°C</h1>
+
+        <h3 id="condition">Weather Condition</h3>
+
+        <div class="details">
+
+            <div class="detail">
+                <h3>💧</h3>
+                <h2 id="humidity">--%</h2>
+                <p>Humidity</p>
+            </div>
+
+            <div class="detail">
+                <h3>🌬️</h3>
+                <h2 id="wind">-- m/s</h2>
+                <p>Wind Speed</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer>
+        <p>Powered by OpenWeatherMap API</p>
+        <p>© 2026 ATMOS Weather</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

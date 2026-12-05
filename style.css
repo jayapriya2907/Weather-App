@@ -1,0 +1,162 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #101b3b, #293f75, #624b91);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    text-align: center;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+header h2 {
+    color: #8dc5ff;
+    letter-spacing: 2px;
+}
+
+header p {
+    font-size: 10px;
+    color: #c5d5ed;
+}
+
+.intro h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.intro span {
+    color: #8dc5ff;
+}
+
+.intro p {
+    color: #c4d0e6;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+
+.search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 15px;
+    border: none;
+    border-radius: 12px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-box button {
+    border: none;
+    padding: 14px 20px;
+    border-radius: 12px;
+    background: #83baff;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #b1d4ff;
+}
+
+#error {
+    color: #ffaaaa;
+    font-size: 13px;
+    margin: 10px;
+}
+
+.weather-card {
+    padding: 30px 20px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.13);
+    border: 1px solid rgba(255,255,255,0.25);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 15px 40px #0003;
+}
+
+.weather-card h2 {
+    font-size: 24px;
+}
+
+.weather-card > p {
+    color: #c7d5eb;
+    margin-top: 8px;
+}
+
+.weather-card img {
+    width: 120px;
+    height: 120px;
+}
+
+.weather-card > h1 {
+    font-size: 60px;
+    margin: 5px;
+}
+
+.weather-card > h3 {
+    text-transform: capitalize;
+}
+
+.details {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 30px;
+    gap: 15px;
+}
+
+.detail {
+    background: #ffffff17;
+    padding: 20px;
+    border-radius: 15px;
+    width: 50%;
+}
+
+.detail p {
+    color: #c7d5eb;
+    margin-top: 8px;
+    font-size: 13px;
+}
+
+footer {
+    margin-top: 25px;
+    color: #bdcce2;
+    font-size: 12px;
+    line-height: 2;
+}
+
+@media(max-width: 450px) {
+    header p {
+        font-size: 8px;
+    }
+
+    .intro h1 {
+        font-size: 26px;
+    }
+
+    .search-box {
+        flex-direction: column;
+    }
+}
